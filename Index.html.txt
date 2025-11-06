@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>رستوران فیروزه</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">🍽️ رستوران فیروزه</div>
+    <nav>
+      <a href="#">خانه</a>
+      <a href="#">منو</a>
+      <a href="#">درباره ما</a>
+      <a href="#">تماس</a>
+    </nav>
+    <button class="btn">رزرو میز</button>
+  </header>
+
+  <section class="hero">
+    <img src="https://source.unsplash.com/featured/?restaurant,food" alt="غذای خوشمزه" />
+    <h1>تجربه‌ای متفاوت از طعم‌های اصیل</h1>
+    <p>با ما طعم واقعی غذا را بچشید. منوی متنوع، محیط دل‌نشین، و خدمات بی‌نظیر.</p>
+    <button class="btn">مشاهده منو</button>
+    <button class="btn">رزرو آنلاین</button>
+  </section>
+
+  <section class="section">
+    <h2>غذاهای محبوب</h2>
+    <div class="menu-items">
+      <div class="card">
+        <img src="https://source.unsplash.com/250x150/?steak" alt="استیک" />
+        <h3>استیک مخصوص</h3>
+        <p>۲۵۰٬۰۰۰ تومان</p>
+        <button class="btn">سفارش</button>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/250x150/?pasta" alt="پاستا" />
+        <h3>پاستا آلفردو</h3>
+        <p>۱۸۰٬۰۰۰ تومان</p>
+        <button class="btn">سفارش</button>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/250x150/?salad" alt="سالاد" />
+        <h3>سالاد مدیترانه‌ای</h3>
+        <p>۹۰٬۰۰۰ تومان</p>
+        <button class="btn">سفارش</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>درباره ما</h2>
+    <p>رستوران فیروزه با بیش از ۱۰ سال تجربه، میزبان لحظات خوش شماست. ما با استفاده از مواد اولیه تازه و سرآشپزهای حرفه‌ای، بهترین غذاها را برای شما آماده می‌کنیم.</p>
+  </section>
+
+  <section class="section">
+    <h2>نظرات مشتریان</h2>
+    <div class="testimonial">"محیط بسیار دل‌نشین و غذاها عالی بودن. حتماً دوباره میام!" – سارا</div>
+    <div class="testimonial">"سرویس‌دهی سریع و کیفیت بالا. ممنون از تیم حرفه‌ای رستوران فیروزه." – علی</div>
+  </section>
+
+  <section class="section">
+    <h2>تماس با ما</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="نام شما" />
+      <input type="email" placeholder="ایمیل" />
+      <textarea rows="4" placeholder="پیام شما"></textarea>
+      <button class="btn">ارسال پیام</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 رستوران فیروزه | طراحی شده با عشق</p>
+  </footer>
+
+</body>
+</html>
